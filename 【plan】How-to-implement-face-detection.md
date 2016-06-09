@@ -1,7 +1,7 @@
 # API 
 
 ```rb
-webcam.face(HaarXMLPath,param) |faceimg| {
+webcam.face(HaarXMLPath,param) {|faceimg|
   # temorary JPEG format...
 
 }
